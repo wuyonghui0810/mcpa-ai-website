@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T09:10:43.836281+00:00",
+  "generated_at": "2026-11-22T09:28:22.128408+00:00",
   "count": 500,
   "servers": [
     {
@@ -8,7 +8,7 @@
       "full_name": "HKUDS/nanobot",
       "owner": "HKUDS",
       "description": "Your lightweight open-source personal agent.",
-      "stars": 50258,
+      "stars": 50259,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -35,7 +35,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/HKUDS/nanobot",
-      "updated_at": "2026-11-22T08:17:07Z",
+      "updated_at": "2026-11-22T09:27:51Z",
       "created_at": "2026-02-01T07:16:15Z"
     },
     {
@@ -44,7 +44,7 @@
       "full_name": "DeusData/codebase-memory-mcp",
       "owner": "DeusData",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-      "stars": 49011,
+      "stars": 49012,
       "language": "C",
       "license": "MIT",
       "topics": [
@@ -71,7 +71,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/DeusData/codebase-memory-mcp",
-      "updated_at": "2026-11-22T08:50:24Z",
+      "updated_at": "2026-11-22T09:27:34Z",
       "created_at": "2026-02-24T22:01:00Z"
     },
     {
@@ -80,7 +80,7 @@
       "full_name": "ahujasid/mcp-for-blender",
       "owner": "ahujasid",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "stars": 35295,
+      "stars": 35298,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -98,7 +98,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/ahujasid/mcp-for-blender",
-      "updated_at": "2026-11-22T08:53:20Z",
+      "updated_at": "2026-11-22T09:26:50Z",
       "created_at": "2025-03-07T09:58:58Z"
     },
     {
@@ -155,7 +155,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/eclipse-theia/theia",
-      "updated_at": "2026-11-22T03:43:07Z",
+      "updated_at": "2026-11-22T09:25:07Z",
       "created_at": "2017-02-24T14:42:05Z"
     },
     {
@@ -200,7 +200,7 @@
       "full_name": "rocketride-org/rocketride-server",
       "owner": "rocketride-org",
       "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
-      "stars": 19997,
+      "stars": 19998,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -227,7 +227,7 @@
       ],
       "category": "Knowledge",
       "github_url": "https://github.com/rocketride-org/rocketride-server",
-      "updated_at": "2026-11-22T08:40:46Z",
+      "updated_at": "2026-11-22T09:25:11Z",
       "created_at": "2026-02-11T17:02:53Z"
     },
     {
@@ -236,7 +236,7 @@
       "full_name": "jub0t/Concat",
       "owner": "jub0t",
       "description": "Beta: The truly free, open-source, local-first, cross-platform video editor. Scriptable through a JSON-RPC API & MCP.",
-      "stars": 19508,
+      "stars": 19510,
       "language": "Rust",
       "license": "AGPL-3.0",
       "topics": [
@@ -258,7 +258,7 @@
       ],
       "category": "Productivity",
       "github_url": "https://github.com/jub0t/Concat",
-      "updated_at": "2026-11-22T09:07:30Z",
+      "updated_at": "2026-11-22T09:26:58Z",
       "created_at": "2026-08-25T18:34:47Z"
     },
     {
@@ -267,7 +267,7 @@
       "full_name": "xerj-org/xerj",
       "owner": "xerj-org",
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-      "stars": 19297,
+      "stars": 19299,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -294,7 +294,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/xerj-org/xerj",
-      "updated_at": "2026-11-22T09:10:29Z",
+      "updated_at": "2026-11-22T09:19:44Z",
       "created_at": "2026-06-30T04:32:45Z"
     },
     {
@@ -545,7 +545,7 @@
       "full_name": "kajisho5/ffmpeg-skill",
       "owner": "kajisho5",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "stars": 9430,
+      "stars": 9437,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -572,7 +572,7 @@
       ],
       "category": "Cloud",
       "github_url": "https://github.com/kajisho5/ffmpeg-skill",
-      "updated_at": "2026-11-22T09:10:17Z",
+      "updated_at": "2026-11-22T09:23:11Z",
       "created_at": "2026-09-03T14:33:38Z"
     },
     {
@@ -616,7 +616,7 @@
       "full_name": "WenyuChiou/awesome-agentic-ai-zh",
       "owner": "WenyuChiou",
       "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
-      "stars": 8848,
+      "stars": 8849,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -642,7 +642,7 @@
       ],
       "category": "Knowledge",
       "github_url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
-      "updated_at": "2026-11-22T08:37:43Z",
+      "updated_at": "2026-11-22T09:23:19Z",
       "created_at": "2026-05-04T22:18:51Z"
     },
     {
@@ -819,7 +819,7 @@
       "full_name": "beenuar/AiSOC",
       "owner": "beenuar",
       "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
-      "stars": 7328,
+      "stars": 7331,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -846,7 +846,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/beenuar/AiSOC",
-      "updated_at": "2026-11-22T09:09:12Z",
+      "updated_at": "2026-11-22T09:26:01Z",
       "created_at": "2026-05-02T03:30:19Z"
     },
     {
@@ -1018,7 +1018,7 @@
       "full_name": "54yyyu/zotero-mcp",
       "owner": "54yyyu",
       "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
-      "stars": 6025,
+      "stars": 6026,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1036,7 +1036,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/54yyyu/zotero-mcp",
-      "updated_at": "2026-11-22T07:58:52Z",
+      "updated_at": "2026-11-22T09:15:01Z",
       "created_at": "2025-03-22T14:47:42Z"
     },
     {
@@ -1105,7 +1105,7 @@
       "full_name": "Appllama/appllama-skills",
       "owner": "Appllama",
       "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-      "stars": 5621,
+      "stars": 5622,
       "language": "Unknown",
       "license": "MIT",
       "topics": [
@@ -1131,7 +1131,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/Appllama/appllama-skills",
-      "updated_at": "2026-11-22T08:14:08Z",
+      "updated_at": "2026-11-22T09:27:42Z",
       "created_at": "2026-08-13T07:19:54Z"
     },
     {
@@ -1176,7 +1176,7 @@
       "full_name": "vAPI-Network/vapi-network",
       "owner": "vAPI-Network",
       "description": "Buyer-controlled client for x402 API payments in USDC on Base.",
-      "stars": 5504,
+      "stars": 5509,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -1196,7 +1196,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/vAPI-Network/vapi-network",
-      "updated_at": "2026-11-22T08:28:29Z",
+      "updated_at": "2026-11-22T09:25:47Z",
       "created_at": "2026-10-02T13:05:19Z"
     },
     {
@@ -1625,7 +1625,7 @@
       "full_name": "mixelpixx/KiCAD-MCP-Server",
       "owner": "mixelpixx",
       "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
-      "stars": 3478,
+      "stars": 3479,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1646,7 +1646,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
-      "updated_at": "2026-11-22T08:36:06Z",
+      "updated_at": "2026-11-22T09:15:16Z",
       "created_at": "2025-04-26T13:56:18Z"
     },
     {
@@ -1865,7 +1865,7 @@
       "full_name": "aoci-spec/aoci-code",
       "owner": "aoci-spec",
       "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
-      "stars": 2879,
+      "stars": 2880,
       "language": "Go",
       "license": "NOASSERTION",
       "topics": [
@@ -1892,7 +1892,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/aoci-spec/aoci-code",
-      "updated_at": "2026-11-22T08:10:38Z",
+      "updated_at": "2026-11-22T09:11:05Z",
       "created_at": "2026-08-08T11:33:08Z"
     },
     {
@@ -2004,7 +2004,7 @@
       "full_name": "bookwjitchieni1986/blender-ai-mcp-addon",
       "owner": "bookwjitchieni1986",
       "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": 2705,
+      "stars": 2708,
       "language": "Unknown",
       "license": "MIT",
       "topics": [
@@ -2031,7 +2031,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-      "updated_at": "2026-11-22T09:10:29Z",
+      "updated_at": "2026-11-22T09:25:32Z",
       "created_at": "2026-11-19T14:43:10Z"
     },
     {
@@ -2712,7 +2712,7 @@
       "full_name": "JosssphZhou/poki",
       "owner": "JosssphZhou",
       "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "stars": 1775,
+      "stars": 1779,
       "language": "Swift",
       "license": "AGPL-3.0",
       "topics": [
@@ -2736,7 +2736,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/JosssphZhou/poki",
-      "updated_at": "2026-11-22T08:59:29Z",
+      "updated_at": "2026-11-22T09:24:50Z",
       "created_at": "2026-11-05T15:04:31Z"
     },
     {
@@ -4557,7 +4557,7 @@
       "full_name": "Dakkshin/after-effects-mcp",
       "owner": "Dakkshin",
       "description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.",
-      "stars": 910,
+      "stars": 911,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -4575,7 +4575,7 @@
       ],
       "category": "Media",
       "github_url": "https://github.com/Dakkshin/after-effects-mcp",
-      "updated_at": "2026-11-22T00:51:44Z",
+      "updated_at": "2026-11-22T09:20:35Z",
       "created_at": "2025-04-12T17:48:12Z"
     },
     {
@@ -5735,7 +5735,7 @@
       "full_name": "vstorm-co/agenticos",
       "owner": "vstorm-co",
       "description": "Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.",
-      "stars": 692,
+      "stars": 694,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -5762,7 +5762,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/vstorm-co/agenticos",
-      "updated_at": "2026-11-22T09:04:11Z",
+      "updated_at": "2026-11-22T09:14:45Z",
       "created_at": "2026-07-31T09:53:01Z"
     },
     {
@@ -6231,7 +6231,7 @@
       "full_name": "actionhero/keryx",
       "owner": "actionhero",
       "description": "Keryx: The Fullstack TypeScript Framework for MCP and APIs",
-      "stars": 620,
+      "stars": 619,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -6251,7 +6251,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/actionhero/keryx",
-      "updated_at": "2026-11-22T08:32:18Z",
+      "updated_at": "2026-11-22T09:11:34Z",
       "created_at": "2024-03-04T00:51:15Z"
     },
     {
@@ -6296,7 +6296,7 @@
       "full_name": "Graphicle-AI/graphicle",
       "owner": "Graphicle-AI",
       "description": "Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.",
-      "stars": 617,
+      "stars": 618,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -6323,7 +6323,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/Graphicle-AI/graphicle",
-      "updated_at": "2026-11-22T03:01:15Z",
+      "updated_at": "2026-11-22T09:20:58Z",
       "created_at": "2026-10-14T12:25:36Z"
     },
     {
@@ -7185,7 +7185,7 @@
       "full_name": "gogoymh/auto-ontology-mcp",
       "owner": "gogoymh",
       "description": "NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.",
-      "stars": 527,
+      "stars": 528,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -7200,7 +7200,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/gogoymh/auto-ontology-mcp",
-      "updated_at": "2026-11-22T08:33:59Z",
+      "updated_at": "2026-11-22T09:14:15Z",
       "created_at": "2026-11-06T12:09:07Z"
     },
     {
@@ -8601,32 +8601,12 @@
       "created_at": "2025-07-11T11:35:45Z"
     },
     {
-      "id": 906245192,
-      "name": "mcp-reddit",
-      "full_name": "adhikasp/mcp-reddit",
-      "owner": "adhikasp",
-      "description": "A Model Context Protocol (MCP) server that provides tools for fetching and analyzing Reddit content.",
-      "stars": 440,
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "reddit"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/adhikasp/mcp-reddit",
-      "updated_at": "2026-11-22T05:13:56Z",
-      "created_at": "2024-12-20T13:21:47Z"
-    },
-    {
       "id": 1233956613,
       "name": "gflow-cli",
       "full_name": "ffroliva/gflow-cli",
       "owner": "ffroliva",
       "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, Codex or the terminal. Free, MIT, on PyPI. Independent project, not affiliated with Google.",
-      "stars": 439,
+      "stars": 440,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -8653,8 +8633,28 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/ffroliva/gflow-cli",
-      "updated_at": "2026-11-22T05:23:51Z",
+      "updated_at": "2026-11-22T09:14:23Z",
       "created_at": "2026-05-09T15:05:54Z"
+    },
+    {
+      "id": 906245192,
+      "name": "mcp-reddit",
+      "full_name": "adhikasp/mcp-reddit",
+      "owner": "adhikasp",
+      "description": "A Model Context Protocol (MCP) server that provides tools for fetching and analyzing Reddit content.",
+      "stars": 440,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "reddit"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/adhikasp/mcp-reddit",
+      "updated_at": "2026-11-22T05:13:56Z",
+      "created_at": "2024-12-20T13:21:47Z"
     },
     {
       "id": 1242093501,
@@ -9367,32 +9367,6 @@
       "created_at": "2025-03-14T15:05:49Z"
     },
     {
-      "id": 938111182,
-      "name": "mcp-email-server",
-      "full_name": "Wh1isper/mcp-email-server",
-      "owner": "Wh1isper",
-      "description": "Full-featured, multi-account MCP email server for Windows, macOS, and Linux—read, search, organize, and send email via IMAP and SMTP.",
-      "stars": 400,
-      "language": "Python",
-      "license": "BSD-3-Clause",
-      "topics": [
-        "email",
-        "email-server",
-        "fastmcp",
-        "imap",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "multi-account",
-        "python",
-        "smtp"
-      ],
-      "category": "Search",
-      "github_url": "https://github.com/Wh1isper/mcp-email-server",
-      "updated_at": "2026-11-21T21:35:52Z",
-      "created_at": "2025-02-24T12:46:46Z"
-    },
-    {
       "id": 1151752366,
       "name": "mirroir-mcp",
       "full_name": "jfarcand/mirroir-mcp",
@@ -9427,6 +9401,32 @@
       "github_url": "https://github.com/jfarcand/mirroir-mcp",
       "updated_at": "2026-11-22T01:02:37Z",
       "created_at": "2026-02-06T21:20:07Z"
+    },
+    {
+      "id": 938111182,
+      "name": "mcp-email-server",
+      "full_name": "Wh1isper/mcp-email-server",
+      "owner": "Wh1isper",
+      "description": "Full-featured, multi-account MCP email server for Windows, macOS, and Linux—read, search, organize, and send email via IMAP and SMTP.",
+      "stars": 400,
+      "language": "Python",
+      "license": "BSD-3-Clause",
+      "topics": [
+        "email",
+        "email-server",
+        "fastmcp",
+        "imap",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-account",
+        "python",
+        "smtp"
+      ],
+      "category": "Search",
+      "github_url": "https://github.com/Wh1isper/mcp-email-server",
+      "updated_at": "2026-11-21T21:35:52Z",
+      "created_at": "2025-02-24T12:46:46Z"
     },
     {
       "id": 1383604528,
@@ -10247,8 +10247,11 @@
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
+        "case-law",
         "claude-mcp",
         "court-judgments",
+        "law",
+        "legal",
         "legal-ai",
         "legal-research",
         "legal-search",
@@ -10267,7 +10270,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/aa0101181514/tw-legal-rag",
-      "updated_at": "2026-11-22T08:57:47Z",
+      "updated_at": "2026-11-22T09:13:13Z",
       "created_at": "2026-05-23T04:12:36Z"
     },
     {
@@ -10492,36 +10495,12 @@
       "created_at": "2025-11-10T12:00:07Z"
     },
     {
-      "id": 1007867461,
-      "name": "reddit-mcp-server",
-      "full_name": "jordanburke/reddit-mcp-server",
-      "owner": "jordanburke",
-      "description": "Reddit MCP server: browse subreddits, search posts, read comment threads and user history, and create, edit or delete posts and replies. Works keyless with no API key (RSS + Arctic Shift archive), or with OAuth for full live access.",
-      "stars": 343,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "claude",
-        "llm-tools",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "reddit",
-        "reddit-api",
-        "typescript"
-      ],
-      "category": "Search",
-      "github_url": "https://github.com/jordanburke/reddit-mcp-server",
-      "updated_at": "2026-11-21T13:43:35Z",
-      "created_at": "2025-06-24T16:49:35Z"
-    },
-    {
       "id": 1450202768,
       "name": "phonedriver",
       "full_name": "hridaya423/phonedriver",
       "owner": "hridaya423",
       "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
-      "stars": 342,
+      "stars": 343,
       "language": "Rust",
       "license": "AGPL-3.0",
       "topics": [
@@ -10548,8 +10527,32 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/hridaya423/phonedriver",
-      "updated_at": "2026-11-22T02:15:28Z",
+      "updated_at": "2026-11-22T09:10:45Z",
       "created_at": "2026-11-08T11:02:30Z"
+    },
+    {
+      "id": 1007867461,
+      "name": "reddit-mcp-server",
+      "full_name": "jordanburke/reddit-mcp-server",
+      "owner": "jordanburke",
+      "description": "Reddit MCP server: browse subreddits, search posts, read comment threads and user history, and create, edit or delete posts and replies. Works keyless with no API key (RSS + Arctic Shift archive), or with OAuth for full live access.",
+      "stars": 343,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "claude",
+        "llm-tools",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "reddit",
+        "reddit-api",
+        "typescript"
+      ],
+      "category": "Search",
+      "github_url": "https://github.com/jordanburke/reddit-mcp-server",
+      "updated_at": "2026-11-21T13:43:35Z",
+      "created_at": "2025-06-24T16:49:35Z"
     },
     {
       "id": 1198184494,
@@ -10557,7 +10560,7 @@
       "full_name": "abdulmominsakib/localmind",
       "owner": "abdulmominsakib",
       "description": "A mobile application designed to provide a beautiful, fast, and privacy-respecting interface for on device LLM and local LLM servers and cloud providers",
-      "stars": 340,
+      "stars": 341,
       "language": "Dart",
       "license": "MIT",
       "topics": [
@@ -10584,7 +10587,7 @@
       ],
       "category": "Cloud",
       "github_url": "https://github.com/abdulmominsakib/localmind",
-      "updated_at": "2026-11-21T17:14:07Z",
+      "updated_at": "2026-11-22T09:21:42Z",
       "created_at": "2026-04-01T07:31:47Z"
     },
     {
@@ -12907,27 +12910,6 @@
       "created_at": "2026-02-09T19:31:12Z"
     },
     {
-      "id": 909177153,
-      "name": "paperless-mcp",
-      "full_name": "nloui/paperless-mcp",
-      "owner": "nloui",
-      "description": "An MCP (Model Context Protocol) server for interacting with a Paperless-NGX API server. This server provides tools for managing documents, tags, correspondents, and document types in your Paperless-NGX instance.",
-      "stars": 252,
-      "language": "TypeScript",
-      "license": "Unknown",
-      "topics": [
-        "claude",
-        "document-management",
-        "mcp",
-        "model-context-protocol",
-        "paperless-ngx"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/nloui/paperless-mcp",
-      "updated_at": "2026-11-19T20:55:54Z",
-      "created_at": "2024-12-27T23:56:43Z"
-    },
-    {
       "id": 1173009661,
       "name": "PerformanceStudio",
       "full_name": "erikdarlingdata/PerformanceStudio",
@@ -12961,6 +12943,27 @@
       "github_url": "https://github.com/erikdarlingdata/PerformanceStudio",
       "updated_at": "2026-11-17T11:19:37Z",
       "created_at": "2026-03-04T23:17:28Z"
+    },
+    {
+      "id": 909177153,
+      "name": "paperless-mcp",
+      "full_name": "nloui/paperless-mcp",
+      "owner": "nloui",
+      "description": "An MCP (Model Context Protocol) server for interacting with a Paperless-NGX API server. This server provides tools for managing documents, tags, correspondents, and document types in your Paperless-NGX instance.",
+      "stars": 252,
+      "language": "TypeScript",
+      "license": "Unknown",
+      "topics": [
+        "claude",
+        "document-management",
+        "mcp",
+        "model-context-protocol",
+        "paperless-ngx"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/nloui/paperless-mcp",
+      "updated_at": "2026-11-19T20:55:54Z",
+      "created_at": "2024-12-27T23:56:43Z"
     },
     {
       "id": 1333254657,
@@ -13300,6 +13303,32 @@
       "created_at": "2026-06-19T19:42:40Z"
     },
     {
+      "id": 1168595356,
+      "name": "1c-mcp",
+      "full_name": "Untru/1c-mcp",
+      "owner": "Untru",
+      "description": "Curated list of MCP servers for 1C:Enterprise ecosystem | Каталог MCP-серверов для экосистемы 1С:Предприятие",
+      "stars": 243,
+      "language": "Python",
+      "license": "Unknown",
+      "topics": [
+        "1c",
+        "1c-enterprise",
+        "ai",
+        "awesome-list",
+        "bsl",
+        "claude",
+        "cursor",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/Untru/1c-mcp",
+      "updated_at": "2026-11-21T13:26:51Z",
+      "created_at": "2026-02-27T15:18:01Z"
+    },
+    {
       "id": 1123397717,
       "name": "ZotSeek",
       "full_name": "introfini/ZotSeek",
@@ -13334,32 +13363,6 @@
       "github_url": "https://github.com/introfini/ZotSeek",
       "updated_at": "2026-11-21T17:58:06Z",
       "created_at": "2025-12-26T19:37:29Z"
-    },
-    {
-      "id": 1168595356,
-      "name": "1c-mcp",
-      "full_name": "Untru/1c-mcp",
-      "owner": "Untru",
-      "description": "Curated list of MCP servers for 1C:Enterprise ecosystem | Каталог MCP-серверов для экосистемы 1С:Предприятие",
-      "stars": 243,
-      "language": "Python",
-      "license": "Unknown",
-      "topics": [
-        "1c",
-        "1c-enterprise",
-        "ai",
-        "awesome-list",
-        "bsl",
-        "claude",
-        "cursor",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/Untru/1c-mcp",
-      "updated_at": "2026-11-21T13:26:51Z",
-      "created_at": "2026-02-27T15:18:01Z"
     },
     {
       "id": 989406293,
