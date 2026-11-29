@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:43:21.411654+00:00",
+  "generated_at": "2026-11-29T09:57:26.536511+00:00",
   "count": 500,
   "servers": [
     {
@@ -80,7 +80,7 @@
       "full_name": "ahujasid/mcp-for-blender",
       "owner": "ahujasid",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "stars": 36200,
+      "stars": 36204,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -98,7 +98,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/ahujasid/mcp-for-blender",
-      "updated_at": "2026-11-29T09:41:16Z",
+      "updated_at": "2026-11-29T09:54:31Z",
       "created_at": "2025-03-07T09:58:58Z"
     },
     {
@@ -107,7 +107,7 @@
       "full_name": "PrefectHQ/fastmcp",
       "owner": "PrefectHQ",
       "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
-      "stars": 28802,
+      "stars": 28803,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -123,7 +123,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/PrefectHQ/fastmcp",
-      "updated_at": "2026-11-29T08:36:24Z",
+      "updated_at": "2026-11-29T09:45:07Z",
       "created_at": "2024-11-30T01:47:40Z"
     },
     {
@@ -132,7 +132,7 @@
       "full_name": "jub0t/Concat",
       "owner": "jub0t",
       "description": "The open-source CapCut alternative.",
-      "stars": 23041,
+      "stars": 23045,
       "language": "Rust",
       "license": "AGPL-3.0",
       "topics": [
@@ -154,7 +154,7 @@
       ],
       "category": "Productivity",
       "github_url": "https://github.com/jub0t/Concat",
-      "updated_at": "2026-11-29T09:37:20Z",
+      "updated_at": "2026-11-29T09:56:50Z",
       "created_at": "2026-08-25T18:34:47Z"
     },
     {
@@ -401,7 +401,7 @@
       "full_name": "kajisho5/ffmpeg-skill",
       "owner": "kajisho5",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "stars": 12430,
+      "stars": 12436,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -428,7 +428,7 @@
       ],
       "category": "Cloud",
       "github_url": "https://github.com/kajisho5/ffmpeg-skill",
-      "updated_at": "2026-11-29T09:40:51Z",
+      "updated_at": "2026-11-29T09:54:57Z",
       "created_at": "2026-09-03T14:33:38Z"
     },
     {
@@ -581,7 +581,7 @@
       "full_name": "homarr-labs/dashboard-icons",
       "owner": "homarr-labs",
       "description": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
-      "stars": 9182,
+      "stars": 9183,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -607,7 +607,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/homarr-labs/dashboard-icons",
-      "updated_at": "2026-11-29T02:42:34Z",
+      "updated_at": "2026-11-29T09:50:51Z",
       "created_at": "2022-08-16T15:41:54Z"
     },
     {
@@ -1169,7 +1169,7 @@
       "full_name": "KnockOutEZ/wigolo",
       "owner": "KnockOutEZ",
       "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
-      "stars": 5566,
+      "stars": 5567,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -1196,7 +1196,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/KnockOutEZ/wigolo",
-      "updated_at": "2026-11-29T07:51:09Z",
+      "updated_at": "2026-11-29T09:56:25Z",
       "created_at": "2026-04-12T15:04:11Z"
     },
     {
@@ -1743,7 +1743,7 @@
       "full_name": "blazickjp/arxiv-mcp-server",
       "owner": "blazickjp",
       "description": "A local MCP server for agent literature work. Original-LaTeX section reads, BibTeX from arXiv metadata, and topic watches. Papers stay on disk. Search is optional.",
-      "stars": 3310,
+      "stars": 3311,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -1760,7 +1760,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/blazickjp/arxiv-mcp-server",
-      "updated_at": "2026-11-29T02:43:58Z",
+      "updated_at": "2026-11-29T09:44:10Z",
       "created_at": "2024-11-29T16:34:00Z"
     },
     {
@@ -2161,7 +2161,7 @@
       "full_name": "INK-Q/agy-fast",
       "owner": "INK-Q",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "stars": 2567,
+      "stars": 2570,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -2188,7 +2188,7 @@
       ],
       "category": "Filesystem",
       "github_url": "https://github.com/INK-Q/agy-fast",
-      "updated_at": "2026-11-29T09:42:07Z",
+      "updated_at": "2026-11-29T09:54:32Z",
       "created_at": "2026-11-19T04:58:46Z"
     },
     {
@@ -2337,7 +2337,7 @@
       "full_name": "JosssphZhou/poki",
       "owner": "JosssphZhou",
       "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "stars": 2238,
+      "stars": 2239,
       "language": "Swift",
       "license": "AGPL-3.0",
       "topics": [
@@ -2361,7 +2361,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/JosssphZhou/poki",
-      "updated_at": "2026-11-29T08:32:58Z",
+      "updated_at": "2026-11-29T09:54:15Z",
       "created_at": "2026-11-05T15:04:31Z"
     },
     {
@@ -4166,7 +4166,7 @@
       "full_name": "codepawl/crucible",
       "owner": "codepawl",
       "description": "3D engine that AI agents drive",
-      "stars": 1071,
+      "stars": 1072,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -4193,7 +4193,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/codepawl/crucible",
-      "updated_at": "2026-11-29T03:56:13Z",
+      "updated_at": "2026-11-29T09:44:57Z",
       "created_at": "2026-10-08T20:06:27Z"
     },
     {
@@ -4461,6 +4461,42 @@
       "created_at": "2026-02-15T17:08:48Z"
     },
     {
+      "id": 1353897250,
+      "name": "everyinfra-agent-plugins",
+      "full_name": "everyinfra/everyinfra-agent-plugins",
+      "owner": "everyinfra",
+      "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 718 data APIs across 110 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
+      "stars": 966,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "amazon-scraper",
+        "captcha-solver",
+        "claude-code",
+        "cursor",
+        "douyin",
+        "everyinfra",
+        "instagram-api",
+        "linkedin-scraper",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "reddit-api",
+        "scraper-api",
+        "serp-api",
+        "tiktok-api",
+        "twitter-api",
+        "web-scraping",
+        "xiaohongshu",
+        "youtube-api"
+      ],
+      "category": "Search",
+      "github_url": "https://github.com/everyinfra/everyinfra-agent-plugins",
+      "updated_at": "2026-11-29T09:48:41Z",
+      "created_at": "2026-09-01T18:23:38Z"
+    },
+    {
       "id": 1391814933,
       "name": "squadra",
       "full_name": "dagoSte/squadra",
@@ -4495,42 +4531,6 @@
       "github_url": "https://github.com/dagoSte/squadra",
       "updated_at": "2026-11-29T03:37:10Z",
       "created_at": "2026-09-28T04:44:21Z"
-    },
-    {
-      "id": 1353897250,
-      "name": "everyinfra-agent-plugins",
-      "full_name": "everyinfra/everyinfra-agent-plugins",
-      "owner": "everyinfra",
-      "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 718 data APIs across 110 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
-      "stars": 965,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "ai-agents",
-        "amazon-scraper",
-        "captcha-solver",
-        "claude-code",
-        "cursor",
-        "douyin",
-        "everyinfra",
-        "instagram-api",
-        "linkedin-scraper",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "reddit-api",
-        "scraper-api",
-        "serp-api",
-        "tiktok-api",
-        "twitter-api",
-        "web-scraping",
-        "xiaohongshu",
-        "youtube-api"
-      ],
-      "category": "Search",
-      "github_url": "https://github.com/everyinfra/everyinfra-agent-plugins",
-      "updated_at": "2026-11-29T08:40:37Z",
-      "created_at": "2026-09-01T18:23:38Z"
     },
     {
       "id": 914593860,
@@ -5068,7 +5068,7 @@
       "full_name": "GTAI-1/flow-mcp",
       "owner": "GTAI-1",
       "description": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.",
-      "stars": 867,
+      "stars": 868,
       "language": "TypeScript",
       "license": "Unknown",
       "topics": [
@@ -5081,7 +5081,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/GTAI-1/flow-mcp",
-      "updated_at": "2026-11-29T09:34:54Z",
+      "updated_at": "2026-11-29T09:46:34Z",
       "created_at": "2026-09-21T02:22:15Z"
     },
     {
@@ -7420,7 +7420,7 @@
       "full_name": "tugcantopaloglu/godot-mcp",
       "owner": "tugcantopaloglu",
       "description": "MCP server for full Godot 4.x engine control: 157 tools for AI-driven game development (GDScript and C#/.NET). Tested with Godot 4.7.",
-      "stars": 535,
+      "stars": 536,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -7439,7 +7439,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/tugcantopaloglu/godot-mcp",
-      "updated_at": "2026-11-29T09:24:50Z",
+      "updated_at": "2026-11-29T09:54:05Z",
       "created_at": "2026-02-08T12:00:02Z"
     },
     {
@@ -8647,7 +8647,7 @@
       "full_name": "lemonadesaltbagel/sill",
       "owner": "lemonadesaltbagel",
       "description": "Native Windows Bash for AI coding agents. Run Claude Code, Codex, opencode & Gemini CLI without Git Bash, MSYS2 or WSL. Built in Rust, with MCP support.",
-      "stars": 463,
+      "stars": 464,
       "language": "Rust",
       "license": "Unknown",
       "topics": [
@@ -8669,7 +8669,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/lemonadesaltbagel/sill",
-      "updated_at": "2026-11-29T06:06:35Z",
+      "updated_at": "2026-11-29T09:52:50Z",
       "created_at": "2026-10-23T19:25:58Z"
     },
     {
@@ -10601,29 +10601,6 @@
       "created_at": "2025-03-16T18:27:30Z"
     },
     {
-      "id": 1131021910,
-      "name": "whatsapp-mcp",
-      "full_name": "verygoodplugins/whatsapp-mcp",
-      "owner": "verygoodplugins",
-      "description": "WhatsApp MCP server - Connect Claude to WhatsApp for reading and sending messages",
-      "stars": 351,
-      "language": "Go",
-      "license": "NOASSERTION",
-      "topics": [
-        "anthropic",
-        "claude",
-        "mcp",
-        "mcp-server",
-        "messaging",
-        "model-context-protocol",
-        "whatsapp"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/verygoodplugins/whatsapp-mcp",
-      "updated_at": "2026-11-29T02:37:54Z",
-      "created_at": "2026-01-09T11:01:33Z"
-    },
-    {
       "id": 1198184494,
       "name": "localmind",
       "full_name": "abdulmominsakib/localmind",
@@ -10658,6 +10635,29 @@
       "github_url": "https://github.com/abdulmominsakib/localmind",
       "updated_at": "2026-11-29T03:34:13Z",
       "created_at": "2026-04-01T07:31:47Z"
+    },
+    {
+      "id": 1131021910,
+      "name": "whatsapp-mcp",
+      "full_name": "verygoodplugins/whatsapp-mcp",
+      "owner": "verygoodplugins",
+      "description": "WhatsApp MCP server - Connect Claude to WhatsApp for reading and sending messages",
+      "stars": 351,
+      "language": "Go",
+      "license": "NOASSERTION",
+      "topics": [
+        "anthropic",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "messaging",
+        "model-context-protocol",
+        "whatsapp"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/verygoodplugins/whatsapp-mcp",
+      "updated_at": "2026-11-29T02:37:54Z",
+      "created_at": "2026-01-09T11:01:33Z"
     },
     {
       "id": 1007867461,
@@ -13056,6 +13056,30 @@
       "created_at": "2026-02-25T10:19:30Z"
     },
     {
+      "id": 1105911868,
+      "name": "mcp-arr",
+      "full_name": "aplaceforallmystuff/mcp-arr",
+      "owner": "aplaceforallmystuff",
+      "description": "MCP server for *arr media management suite",
+      "stars": 256,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "claude",
+        "home-automation",
+        "mcp",
+        "mcp-server",
+        "media-management",
+        "model-context-protocol",
+        "radarr",
+        "sonarr"
+      ],
+      "category": "Media",
+      "github_url": "https://github.com/aplaceforallmystuff/mcp-arr",
+      "updated_at": "2026-11-29T09:35:39Z",
+      "created_at": "2025-11-28T10:39:33Z"
+    },
+    {
       "id": 1195094712,
       "name": "zabbix-mcp-server",
       "full_name": "initMAX/zabbix-mcp-server",
@@ -13090,30 +13114,6 @@
       "github_url": "https://github.com/initMAX/zabbix-mcp-server",
       "updated_at": "2026-11-24T07:31:24Z",
       "created_at": "2026-03-29T07:57:29Z"
-    },
-    {
-      "id": 1105911868,
-      "name": "mcp-arr",
-      "full_name": "aplaceforallmystuff/mcp-arr",
-      "owner": "aplaceforallmystuff",
-      "description": "MCP server for *arr media management suite",
-      "stars": 256,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "claude",
-        "home-automation",
-        "mcp",
-        "mcp-server",
-        "media-management",
-        "model-context-protocol",
-        "radarr",
-        "sonarr"
-      ],
-      "category": "Media",
-      "github_url": "https://github.com/aplaceforallmystuff/mcp-arr",
-      "updated_at": "2026-11-29T09:35:39Z",
-      "created_at": "2025-11-28T10:39:33Z"
     },
     {
       "id": 1156046366,
