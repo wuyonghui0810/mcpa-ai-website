@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:44:12.611341+00:00",
+  "generated_at": "2026-12-06T10:00:16.458327+00:00",
   "count": 500,
   "servers": [
     {
@@ -80,7 +80,7 @@
       "full_name": "ahujasid/mcp-for-blender",
       "owner": "ahujasid",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "stars": 37498,
+      "stars": 37503,
       "language": "Python",
       "license": "GPL-3.0",
       "topics": [
@@ -98,7 +98,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/ahujasid/mcp-for-blender",
-      "updated_at": "2026-12-06T09:35:53Z",
+      "updated_at": "2026-12-06T09:54:27Z",
       "created_at": "2025-03-07T09:58:58Z"
     },
     {
@@ -132,7 +132,7 @@
       "full_name": "xerj-org/xerj",
       "owner": "xerj-org",
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-      "stars": 25012,
+      "stars": 25019,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -159,7 +159,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/xerj-org/xerj",
-      "updated_at": "2026-12-06T09:37:40Z",
+      "updated_at": "2026-12-06T09:57:34Z",
       "created_at": "2026-06-30T04:32:45Z"
     },
     {
@@ -168,7 +168,7 @@
       "full_name": "jub0t/Concat",
       "owner": "jub0t",
       "description": "The open-source CapCut alternative.",
-      "stars": 24951,
+      "stars": 24952,
       "language": "Rust",
       "license": "AGPL-3.0",
       "topics": [
@@ -190,7 +190,7 @@
       ],
       "category": "Productivity",
       "github_url": "https://github.com/jub0t/Concat",
-      "updated_at": "2026-12-06T09:35:45Z",
+      "updated_at": "2026-12-06T09:53:25Z",
       "created_at": "2026-08-25T18:34:47Z"
     },
     {
@@ -332,7 +332,7 @@
       "full_name": "CoplayDev/unity-mcp",
       "owner": "CoplayDev",
       "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
-      "stars": 16472,
+      "stars": 16473,
       "language": "C#",
       "license": "MIT",
       "topics": [
@@ -355,7 +355,7 @@
       ],
       "category": "Media",
       "github_url": "https://github.com/CoplayDev/unity-mcp",
-      "updated_at": "2026-12-06T08:56:48Z",
+      "updated_at": "2026-12-06T09:49:48Z",
       "created_at": "2025-03-18T11:01:58Z"
     },
     {
@@ -436,7 +436,7 @@
       "full_name": "holaboss-ai/holaOS",
       "owner": "holaboss-ai",
       "description": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any model, or BYOK. Set up in clicks, not months. Local-first: your data never leaves your machines.",
-      "stars": 11329,
+      "stars": 11328,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -463,7 +463,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/holaboss-ai/holaOS",
-      "updated_at": "2026-12-06T09:26:09Z",
+      "updated_at": "2026-12-06T09:54:47Z",
       "created_at": "2026-03-22T07:36:16Z"
     },
     {
@@ -686,7 +686,7 @@
       "full_name": "irinabuht12-oss/google-ads-meta-ads-mcp",
       "owner": "irinabuht12-oss",
       "description": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
-      "stars": 8911,
+      "stars": 8913,
       "language": "Unknown",
       "license": "MIT",
       "topics": [
@@ -713,7 +713,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
-      "updated_at": "2026-12-06T09:43:06Z",
+      "updated_at": "2026-12-06T09:50:35Z",
       "created_at": "2026-04-06T04:41:14Z"
     },
     {
@@ -1017,7 +1017,7 @@
       "full_name": "54yyyu/zotero-mcp",
       "owner": "54yyyu",
       "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
-      "stars": 6276,
+      "stars": 6277,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1035,7 +1035,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/54yyyu/zotero-mcp",
-      "updated_at": "2026-12-06T08:37:43Z",
+      "updated_at": "2026-12-06T09:55:58Z",
       "created_at": "2025-03-22T14:47:42Z"
     },
     {
@@ -1618,7 +1618,7 @@
       "full_name": "goodnight000/api-anything",
       "owner": "goodnight000",
       "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
-      "stars": 4269,
+      "stars": 4270,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -1640,7 +1640,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/goodnight000/api-anything",
-      "updated_at": "2026-12-06T09:25:46Z",
+      "updated_at": "2026-12-06T09:50:27Z",
       "created_at": "2026-09-27T11:44:26Z"
     },
     {
@@ -1649,7 +1649,7 @@
       "full_name": "INK-Q/agy-fast",
       "owner": "INK-Q",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "stars": 4260,
+      "stars": 4264,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -1676,7 +1676,7 @@
       ],
       "category": "Filesystem",
       "github_url": "https://github.com/INK-Q/agy-fast",
-      "updated_at": "2026-12-06T09:43:10Z",
+      "updated_at": "2026-12-06T09:57:02Z",
       "created_at": "2026-11-19T04:58:46Z"
     },
     {
@@ -1960,7 +1960,7 @@
       "full_name": "wzyn20051216/solidworks-automation-skill",
       "owner": "wzyn20051216",
       "description": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.",
-      "stars": 3022,
+      "stars": 3023,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1984,7 +1984,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/wzyn20051216/solidworks-automation-skill",
-      "updated_at": "2026-12-06T08:58:29Z",
+      "updated_at": "2026-12-06T09:55:46Z",
       "created_at": "2026-03-17T07:40:21Z"
     },
     {
@@ -2751,6 +2751,35 @@
       "created_at": "2025-05-14T13:51:35Z"
     },
     {
+      "id": 1300719974,
+      "name": "concord-mcp",
+      "full_name": "Get-Concord-AI/concord-mcp",
+      "owner": "Get-Concord-AI",
+      "description": "Live messaging for coding agents",
+      "stars": 1894,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "developer-tools",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "mcp-servers",
+        "model-context-protocol"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/Get-Concord-AI/concord-mcp",
+      "updated_at": "2026-12-06T09:49:29Z",
+      "created_at": "2026-07-14T16:30:00Z"
+    },
+    {
       "id": 1028432181,
       "name": "cli-agent-orchestrator",
       "full_name": "awslabs/cli-agent-orchestrator",
@@ -2784,35 +2813,6 @@
       "github_url": "https://github.com/awslabs/cli-agent-orchestrator",
       "updated_at": "2026-12-06T07:42:50Z",
       "created_at": "2025-07-29T14:16:56Z"
-    },
-    {
-      "id": 1300719974,
-      "name": "concord-mcp",
-      "full_name": "Get-Concord-AI/concord-mcp",
-      "owner": "Get-Concord-AI",
-      "description": "Live messaging for coding agents",
-      "stars": 1893,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "agentic-coding",
-        "ai-agents",
-        "claude-code",
-        "code-review",
-        "codex",
-        "coding-agents",
-        "cursor",
-        "developer-tools",
-        "devtools",
-        "mcp",
-        "mcp-server",
-        "mcp-servers",
-        "model-context-protocol"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/Get-Concord-AI/concord-mcp",
-      "updated_at": "2026-12-06T09:22:50Z",
-      "created_at": "2026-07-14T16:30:00Z"
     },
     {
       "id": 1201069034,
@@ -3464,7 +3464,7 @@
       "full_name": "simpsoka/zigzag",
       "owner": "simpsoka",
       "description": "Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.",
-      "stars": 1378,
+      "stars": 1379,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -3483,7 +3483,7 @@
       ],
       "category": "Knowledge",
       "github_url": "https://github.com/simpsoka/zigzag",
-      "updated_at": "2026-12-06T08:38:41Z",
+      "updated_at": "2026-12-06T09:46:21Z",
       "created_at": "2026-10-30T01:53:39Z"
     },
     {
@@ -3747,7 +3747,7 @@
       "full_name": "okimesem1983/blender-ai-mcp-addon",
       "owner": "okimesem1983",
       "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": 1249,
+      "stars": 1256,
       "language": "Unknown",
       "license": "MIT",
       "topics": [
@@ -3774,8 +3774,32 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "updated_at": "2026-12-06T09:44:02Z",
+      "updated_at": "2026-12-06T09:59:50Z",
       "created_at": "2026-12-04T15:18:15Z"
+    },
+    {
+      "id": 960225366,
+      "name": "awesome-mcp-servers",
+      "full_name": "TensorBlock/awesome-mcp-servers",
+      "owner": "TensorBlock",
+      "description": "A comprehensive collection of Model Context Protocol (MCP) servers",
+      "stars": 1239,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "anthropic",
+        "awesome",
+        "genai",
+        "mcp",
+        "mcp-server",
+        "mcp-server-discovery",
+        "mcp-servers",
+        "model-context-protocol"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/TensorBlock/awesome-mcp-servers",
+      "updated_at": "2026-12-06T09:55:19Z",
+      "created_at": "2025-04-04T04:23:33Z"
     },
     {
       "id": 1377707120,
@@ -3812,30 +3836,6 @@
       "github_url": "https://github.com/feimacode/open-design-agent-kit",
       "updated_at": "2026-12-04T16:43:13Z",
       "created_at": "2026-09-19T23:36:29Z"
-    },
-    {
-      "id": 960225366,
-      "name": "awesome-mcp-servers",
-      "full_name": "TensorBlock/awesome-mcp-servers",
-      "owner": "TensorBlock",
-      "description": "A comprehensive collection of Model Context Protocol (MCP) servers",
-      "stars": 1237,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "anthropic",
-        "awesome",
-        "genai",
-        "mcp",
-        "mcp-server",
-        "mcp-server-discovery",
-        "mcp-servers",
-        "model-context-protocol"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/TensorBlock/awesome-mcp-servers",
-      "updated_at": "2026-12-06T09:22:21Z",
-      "created_at": "2025-04-04T04:23:33Z"
     },
     {
       "id": 423101191,
@@ -4042,7 +4042,7 @@
       "full_name": "cinderline/northcinder",
       "owner": "cinderline",
       "description": "Open-source MCP server for comparing products and asking the buyer before purchase.",
-      "stars": 1147,
+      "stars": 1146,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -4059,7 +4059,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/cinderline/northcinder",
-      "updated_at": "2026-12-05T08:51:16Z",
+      "updated_at": "2026-12-06T09:54:48Z",
       "created_at": "2026-08-17T11:42:31Z"
     },
     {
@@ -4430,7 +4430,7 @@
       "full_name": "GTAI-1/flow-mcp",
       "owner": "GTAI-1",
       "description": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.",
-      "stars": 1039,
+      "stars": 1040,
       "language": "TypeScript",
       "license": "Unknown",
       "topics": [
@@ -4443,7 +4443,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/GTAI-1/flow-mcp",
-      "updated_at": "2026-12-06T09:38:15Z",
+      "updated_at": "2026-12-06T09:47:03Z",
       "created_at": "2026-09-21T02:22:15Z"
     },
     {
@@ -4585,7 +4585,7 @@
       "full_name": "hetpatel-11/Adobe_Premiere_Pro_MCP",
       "owner": "hetpatel-11",
       "description": "Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.",
-      "stars": 1001,
+      "stars": 1002,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -4612,7 +4612,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP",
-      "updated_at": "2026-12-06T08:43:07Z",
+      "updated_at": "2026-12-06T09:53:39Z",
       "created_at": "2025-07-07T19:21:59Z"
     },
     {
@@ -4792,7 +4792,7 @@
       "full_name": "sherwinvishesh/clara",
       "owner": "sherwinvishesh",
       "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "stars": 971,
+      "stars": 972,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -4813,7 +4813,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/sherwinvishesh/clara",
-      "updated_at": "2026-12-06T08:45:09Z",
+      "updated_at": "2026-12-06T09:48:57Z",
       "created_at": "2026-11-26T23:46:06Z"
     },
     {
@@ -8228,7 +8228,7 @@
       "full_name": "haoruilee/awesome-agent-native-services",
       "owner": "haoruilee",
       "description": "A curated list of agent-native services and infrastructure for AI agents: email, browsers, memory, sandboxes, payments, and MCP tools. Includes selection criteria and onboarding guides.",
-      "stars": 514,
+      "stars": 516,
       "language": "Python",
       "license": "Unknown",
       "topics": [
@@ -8242,7 +8242,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/haoruilee/awesome-agent-native-services",
-      "updated_at": "2026-12-06T08:26:47Z",
+      "updated_at": "2026-12-06T09:53:27Z",
       "created_at": "2026-03-15T04:02:04Z"
     },
     {
@@ -8472,7 +8472,7 @@
       "full_name": "U-C4N/Autocad-MCP",
       "owner": "U-C4N",
       "description": "AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ezdxf — no AutoCAD needed. Mechanical sheets with ISO GD&T and tolerances, P&ID (ISA-5.1), floor plans, pipe and cable takeoffs.",
-      "stars": 484,
+      "stars": 485,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -8499,7 +8499,7 @@
       ],
       "category": "Filesystem",
       "github_url": "https://github.com/U-C4N/Autocad-MCP",
-      "updated_at": "2026-12-06T09:09:29Z",
+      "updated_at": "2026-12-06T09:48:01Z",
       "created_at": "2026-04-27T09:22:46Z"
     },
     {
@@ -8892,7 +8892,7 @@
       "full_name": "salitronic/eda-agent",
       "owner": "salitronic",
       "description": "Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, editing the open design in place while you watch. 560+ tools: schematic, PCB, library and project automation, design review, audits, rendering, auto-placement, panelization, autonomous design-plan executor. Apache-2.0.",
-      "stars": 451,
+      "stars": 452,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -8919,7 +8919,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/salitronic/eda-agent",
-      "updated_at": "2026-12-06T06:37:09Z",
+      "updated_at": "2026-12-06T09:45:22Z",
       "created_at": "2026-04-16T19:09:52Z"
     },
     {
@@ -9398,7 +9398,7 @@
       "full_name": "Cotal-AI/Cotal",
       "owner": "Cotal-AI",
       "description": "The open standard for agent coordination",
-      "stars": 421,
+      "stars": 422,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -9425,7 +9425,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/Cotal-AI/Cotal",
-      "updated_at": "2026-12-04T22:52:48Z",
+      "updated_at": "2026-12-06T09:57:43Z",
       "created_at": "2026-06-02T02:52:25Z"
     },
     {
@@ -9526,30 +9526,12 @@
       "created_at": "2026-03-02T22:36:21Z"
     },
     {
-      "id": 915822493,
-      "name": "computer-use-mcp",
-      "full_name": "domdomegg/computer-use-mcp",
-      "owner": "domdomegg",
-      "description": "💻 Give AI models complete control of your computer (probably a bad idea)",
-      "stars": 412,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "mcp-server",
-        "model-context-protocol"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/domdomegg/computer-use-mcp",
-      "updated_at": "2026-12-04T19:42:29Z",
-      "created_at": "2025-01-12T22:14:38Z"
-    },
-    {
       "id": 1441965478,
       "name": "iphone-control",
       "full_name": "Derrors/iphone-control",
       "owner": "Derrors",
       "description": "Let AI agents control real iPhones & iPads over USB or Wi-Fi (macOS & Linux). Single Rust binary, MCP server + live viewer — no Xcode, no jailbreak, no Apple ID on iOS 27+.",
-      "stars": 411,
+      "stars": 412,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -9575,8 +9557,26 @@
       ],
       "category": "Knowledge",
       "github_url": "https://github.com/Derrors/iphone-control",
-      "updated_at": "2026-12-06T09:31:18Z",
+      "updated_at": "2026-12-06T09:52:49Z",
       "created_at": "2026-11-01T15:37:29Z"
+    },
+    {
+      "id": 915822493,
+      "name": "computer-use-mcp",
+      "full_name": "domdomegg/computer-use-mcp",
+      "owner": "domdomegg",
+      "description": "💻 Give AI models complete control of your computer (probably a bad idea)",
+      "stars": 412,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/domdomegg/computer-use-mcp",
+      "updated_at": "2026-12-04T19:42:29Z",
+      "created_at": "2025-01-12T22:14:38Z"
     },
     {
       "id": 1342084139,
@@ -10985,7 +10985,7 @@
       "full_name": "yoslo59/TRELLIS-Studio",
       "owner": "yoslo59",
       "description": "Local 3D asset studio powered by TRELLIS.2 and UniRig: image-to-3D, rigging, animation, PBR exports, game preparation, REST API and MCP.",
-      "stars": 338,
+      "stars": 339,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -11009,7 +11009,7 @@
       ],
       "category": "Media",
       "github_url": "https://github.com/yoslo59/TRELLIS-Studio",
-      "updated_at": "2026-12-06T07:47:29Z",
+      "updated_at": "2026-12-06T09:44:40Z",
       "created_at": "2026-11-04T16:28:55Z"
     },
     {
@@ -11132,7 +11132,7 @@
       "full_name": "Sagargupta16/awesome-mcp-servers",
       "owner": "Sagargupta16",
       "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "stars": 332,
+      "stars": 334,
       "language": "Python",
       "license": "CC0-1.0",
       "topics": [
@@ -11148,7 +11148,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "updated_at": "2026-12-06T08:01:06Z",
+      "updated_at": "2026-12-06T09:51:00Z",
       "created_at": "2026-03-04T01:10:56Z"
     },
     {
@@ -12614,35 +12614,6 @@
       "created_at": "2024-12-13T05:10:16Z"
     },
     {
-      "id": 1196674898,
-      "name": "mcp-dev-latam",
-      "full_name": "codespar/mcp-dev-latam",
-      "owner": "codespar",
-      "description": "Open-source MCP servers for Latin American commerce — Pix, NF-e, banking, fiscal, logistics, and messaging across Brazil, Mexico, Argentina, Colombia, Chile, and Peru. MIT, on npm.",
-      "stars": 278,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "agentic-commerce",
-        "ai-agents",
-        "brazil",
-        "claude",
-        "fintech",
-        "latin-america",
-        "llm-tools",
-        "mcp",
-        "model-context-protocol",
-        "nfe",
-        "open-finance",
-        "payments",
-        "pix"
-      ],
-      "category": "Finance",
-      "github_url": "https://github.com/codespar/mcp-dev-latam",
-      "updated_at": "2026-11-26T03:13:07Z",
-      "created_at": "2026-03-30T23:44:31Z"
-    },
-    {
       "id": 1049705027,
       "name": "ontosphere",
       "full_name": "ThHanke/ontosphere",
@@ -12673,6 +12644,35 @@
       "github_url": "https://github.com/ThHanke/ontosphere",
       "updated_at": "2026-12-05T08:32:17Z",
       "created_at": "2025-09-03T11:27:39Z"
+    },
+    {
+      "id": 1196674898,
+      "name": "mcp-dev-latam",
+      "full_name": "codespar/mcp-dev-latam",
+      "owner": "codespar",
+      "description": "Open-source MCP servers for Latin American commerce — Pix, NF-e, banking, fiscal, logistics, and messaging across Brazil, Mexico, Argentina, Colombia, Chile, and Peru. MIT, on npm.",
+      "stars": 278,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agentic-commerce",
+        "ai-agents",
+        "brazil",
+        "claude",
+        "fintech",
+        "latin-america",
+        "llm-tools",
+        "mcp",
+        "model-context-protocol",
+        "nfe",
+        "open-finance",
+        "payments",
+        "pix"
+      ],
+      "category": "Finance",
+      "github_url": "https://github.com/codespar/mcp-dev-latam",
+      "updated_at": "2026-11-26T03:13:07Z",
+      "created_at": "2026-03-30T23:44:31Z"
     },
     {
       "id": 1132073995,
@@ -15152,6 +15152,42 @@
       "created_at": "2025-12-12T13:15:43Z"
     },
     {
+      "id": 1423869466,
+      "name": "Blitz",
+      "full_name": "h3ma209/Blitz",
+      "owner": "h3ma209",
+      "description": "tired of postman? use Blitz! we don't eat your ram and wallet",
+      "stars": 213,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "api-client",
+        "curl",
+        "developer-tools",
+        "dioxus",
+        "graphql",
+        "grpc",
+        "http-client",
+        "insomnia-alternative",
+        "load-testing",
+        "local-first",
+        "mcp",
+        "model-context-protocol",
+        "offline-first",
+        "openapi",
+        "postman",
+        "postman-alternative",
+        "rest-client",
+        "rust",
+        "websocket"
+      ],
+      "category": "DevTools",
+      "github_url": "https://github.com/h3ma209/Blitz",
+      "updated_at": "2026-12-06T09:45:41Z",
+      "created_at": "2026-10-18T00:41:40Z"
+    },
+    {
       "id": 1329830515,
       "name": "lnwjud",
       "full_name": "engasnm111/lnwjud",
@@ -15291,42 +15327,6 @@
       "github_url": "https://github.com/yoloshii/ClawMem",
       "updated_at": "2026-11-08T20:39:57Z",
       "created_at": "2026-02-06T14:34:04Z"
-    },
-    {
-      "id": 1423869466,
-      "name": "Blitz",
-      "full_name": "h3ma209/Blitz",
-      "owner": "h3ma209",
-      "description": "tired of postman? use Blitz! we don't eat your ram and wallet",
-      "stars": 212,
-      "language": "Rust",
-      "license": "MIT",
-      "topics": [
-        "ai-agents",
-        "api-client",
-        "curl",
-        "developer-tools",
-        "dioxus",
-        "graphql",
-        "grpc",
-        "http-client",
-        "insomnia-alternative",
-        "load-testing",
-        "local-first",
-        "mcp",
-        "model-context-protocol",
-        "offline-first",
-        "openapi",
-        "postman",
-        "postman-alternative",
-        "rest-client",
-        "rust",
-        "websocket"
-      ],
-      "category": "DevTools",
-      "github_url": "https://github.com/h3ma209/Blitz",
-      "updated_at": "2026-12-06T09:25:37Z",
-      "created_at": "2026-10-18T00:41:40Z"
     }
   ]
 }
