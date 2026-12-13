@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:20:25.594880+00:00",
+  "generated_at": "2026-12-13T15:41:17.591607+00:00",
   "count": 500,
   "servers": [
     {
@@ -44,7 +44,7 @@
       "full_name": "DeusData/codebase-memory-mcp",
       "owner": "DeusData",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-      "stars": 49970,
+      "stars": 49971,
       "language": "C",
       "license": "MIT",
       "topics": [
@@ -71,7 +71,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/DeusData/codebase-memory-mcp",
-      "updated_at": "2026-12-13T15:04:08Z",
+      "updated_at": "2026-12-13T15:28:25Z",
       "created_at": "2026-02-24T22:01:00Z"
     },
     {
@@ -80,7 +80,7 @@
       "full_name": "ahujasid/mcp-for-blender",
       "owner": "ahujasid",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "stars": 38736,
+      "stars": 38738,
       "language": "Python",
       "license": "GPL-3.0",
       "topics": [
@@ -98,7 +98,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/ahujasid/mcp-for-blender",
-      "updated_at": "2026-12-13T15:19:29Z",
+      "updated_at": "2026-12-13T15:32:05Z",
       "created_at": "2025-03-07T09:58:58Z"
     },
     {
@@ -132,7 +132,7 @@
       "full_name": "jub0t/Concat",
       "owner": "jub0t",
       "description": "The open-source CapCut alternative (with MCP).",
-      "stars": 27125,
+      "stars": 27127,
       "language": "Rust",
       "license": "AGPL-3.0",
       "topics": [
@@ -154,7 +154,7 @@
       ],
       "category": "Productivity",
       "github_url": "https://github.com/jub0t/Concat",
-      "updated_at": "2026-12-13T15:12:49Z",
+      "updated_at": "2026-12-13T15:40:46Z",
       "created_at": "2026-08-25T18:34:47Z"
     },
     {
@@ -163,7 +163,7 @@
       "full_name": "xerj-org/xerj",
       "owner": "xerj-org",
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-      "stars": 27092,
+      "stars": 27099,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -190,7 +190,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/xerj-org/xerj",
-      "updated_at": "2026-12-13T15:10:25Z",
+      "updated_at": "2026-12-13T15:40:49Z",
       "created_at": "2026-06-30T04:32:45Z"
     },
     {
@@ -199,7 +199,7 @@
       "full_name": "Evil0ctal/Douyin_TikTok_Download_API",
       "owner": "Evil0ctal",
       "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
-      "stars": 21894,
+      "stars": 21896,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -225,7 +225,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-      "updated_at": "2026-12-13T15:12:58Z",
+      "updated_at": "2026-12-13T15:32:45Z",
       "created_at": "2021-11-07T01:35:09Z"
     },
     {
@@ -364,7 +364,7 @@
       "full_name": "kajisho5/ffmpeg-skill",
       "owner": "kajisho5",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "stars": 16373,
+      "stars": 16378,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -391,7 +391,7 @@
       ],
       "category": "Cloud",
       "github_url": "https://github.com/kajisho5/ffmpeg-skill",
-      "updated_at": "2026-12-13T15:16:21Z",
+      "updated_at": "2026-12-13T15:40:15Z",
       "created_at": "2026-09-03T14:33:38Z"
     },
     {
@@ -400,7 +400,7 @@
       "full_name": "tonhowtf/omniget",
       "owner": "tonhowtf",
       "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
-      "stars": 14954,
+      "stars": 14955,
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [
@@ -427,7 +427,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/tonhowtf/omniget",
-      "updated_at": "2026-12-13T14:45:33Z",
+      "updated_at": "2026-12-13T15:36:53Z",
       "created_at": "2026-02-11T22:44:56Z"
     },
     {
@@ -651,7 +651,7 @@
       "full_name": "homarr-labs/dashboard-icons",
       "owner": "homarr-labs",
       "description": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
-      "stars": 9246,
+      "stars": 9247,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -677,7 +677,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/homarr-labs/dashboard-icons",
-      "updated_at": "2026-12-13T06:58:01Z",
+      "updated_at": "2026-12-13T15:37:10Z",
       "created_at": "2022-08-16T15:41:54Z"
     },
     {
@@ -886,7 +886,7 @@
       "full_name": "21st-dev/magic-mcp",
       "owner": "21st-dev",
       "description": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish your own — right from your editor. Magic MCP is now the 21st MCP; this package keeps old configs working. Setup: 21st.dev/mcp",
-      "stars": 6993,
+      "stars": 6994,
       "language": "TypeScript",
       "license": "ISC",
       "topics": [
@@ -901,7 +901,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/21st-dev/magic-mcp",
-      "updated_at": "2026-12-13T15:13:17Z",
+      "updated_at": "2026-12-13T15:40:00Z",
       "created_at": "2025-02-19T13:17:50Z"
     },
     {
@@ -910,7 +910,7 @@
       "full_name": "netease-youdao/LobsterAI",
       "owner": "netease-youdao",
       "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
-      "stars": 6649,
+      "stars": 6650,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -931,7 +931,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/netease-youdao/LobsterAI",
-      "updated_at": "2026-12-13T15:17:56Z",
+      "updated_at": "2026-12-13T15:27:10Z",
       "created_at": "2026-02-12T09:56:20Z"
     },
     {
@@ -986,7 +986,7 @@
       "full_name": "vAPI-Network/vapi-network",
       "owner": "vAPI-Network",
       "description": "Buyer-controlled client for x402 API payments in USDC on Base.",
-      "stars": 6543,
+      "stars": 6545,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -1006,7 +1006,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/vAPI-Network/vapi-network",
-      "updated_at": "2026-12-13T14:27:55Z",
+      "updated_at": "2026-12-13T15:39:51Z",
       "created_at": "2026-10-02T13:05:19Z"
     },
     {
@@ -1042,7 +1042,7 @@
       "full_name": "54yyyu/zotero-mcp",
       "owner": "54yyyu",
       "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
-      "stars": 6405,
+      "stars": 6406,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1060,7 +1060,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/54yyyu/zotero-mcp",
-      "updated_at": "2026-12-13T14:22:50Z",
+      "updated_at": "2026-12-13T15:38:46Z",
       "created_at": "2025-03-22T14:47:42Z"
     },
     {
@@ -1234,7 +1234,7 @@
       "full_name": "INK-Q/agy-fast",
       "owner": "INK-Q",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "stars": 5552,
+      "stars": 5556,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -1261,7 +1261,7 @@
       ],
       "category": "Filesystem",
       "github_url": "https://github.com/INK-Q/agy-fast",
-      "updated_at": "2026-12-13T14:54:05Z",
+      "updated_at": "2026-12-13T15:38:20Z",
       "created_at": "2026-11-19T04:58:46Z"
     },
     {
@@ -1929,7 +1929,7 @@
       "full_name": "wzyn20051216/solidworks-automation-skill",
       "owner": "wzyn20051216",
       "description": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.",
-      "stars": 3204,
+      "stars": 3205,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1953,7 +1953,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/wzyn20051216/solidworks-automation-skill",
-      "updated_at": "2026-12-13T12:34:36Z",
+      "updated_at": "2026-12-13T15:23:58Z",
       "created_at": "2026-03-17T07:40:21Z"
     },
     {
@@ -2146,7 +2146,7 @@
       "full_name": "liyupi/yu-ai-agent",
       "owner": "liyupi",
       "description": "基于 Spring Boot 3、Java 21 与 Spring AI 打造的开源 AI 智能体实战项目，由程序员鱼皮编程导航出品，包含 AI 恋爱大师应用与基于 ReAct 模式的自主规划超级智能体 YuManus（OpenManus Java 实现）。项目完整覆盖 LLM 大模型接入、Ollama 本地部署、Prompt 工程优化、ChatMemory 对话记忆、结构化输出、RAG 知识库与 PgVector 向量检索、Tool Calling 工具调用、MCP 模型上下文协议服务开发、SSE 流式推送与 Serverless 部署上线，配套 Vue 3 前端与独立图片搜索 MCP 服务，助你系统掌握企业级 Java AI Agent 开发。",
-      "stars": 2824,
+      "stars": 2825,
       "language": "Java",
       "license": "Unknown",
       "topics": [
@@ -2173,7 +2173,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/liyupi/yu-ai-agent",
-      "updated_at": "2026-12-13T07:07:27Z",
+      "updated_at": "2026-12-13T15:31:51Z",
       "created_at": "2025-04-22T08:13:58Z"
     },
     {
@@ -2497,7 +2497,7 @@
       "full_name": "doobidoo/mcp-memory-service",
       "owner": "doobidoo",
       "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
-      "stars": 2207,
+      "stars": 2206,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -2524,7 +2524,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/doobidoo/mcp-memory-service",
-      "updated_at": "2026-12-13T07:40:25Z",
+      "updated_at": "2026-12-13T15:23:33Z",
       "created_at": "2024-12-26T10:15:44Z"
     },
     {
@@ -2708,7 +2708,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/Get-Concord-AI/concord-mcp",
-      "updated_at": "2026-12-13T14:06:52Z",
+      "updated_at": "2026-12-13T15:39:16Z",
       "created_at": "2026-07-14T16:30:00Z"
     },
     {
@@ -2853,7 +2853,7 @@
       "full_name": "trpc-group/trpc-agent-go",
       "owner": "trpc-group",
       "description": "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.",
-      "stars": 1964,
+      "stars": 1965,
       "language": "Go",
       "license": "Apache-2.0",
       "topics": [
@@ -2878,7 +2878,7 @@
       ],
       "category": "Knowledge",
       "github_url": "https://github.com/trpc-group/trpc-agent-go",
-      "updated_at": "2026-12-13T02:00:33Z",
+      "updated_at": "2026-12-13T15:36:32Z",
       "created_at": "2025-05-14T13:51:35Z"
     },
     {
@@ -3197,7 +3197,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/fetchai/innovation-lab-examples",
-      "updated_at": "2026-12-13T15:12:18Z",
+      "updated_at": "2026-12-13T15:22:49Z",
       "created_at": "2025-06-16T08:07:28Z"
     },
     {
@@ -3230,7 +3230,7 @@
       "full_name": "everyinfra/everyinfra-agent-plugins",
       "owner": "everyinfra",
       "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 816 data APIs across 114 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
-      "stars": 1637,
+      "stars": 1638,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -3257,7 +3257,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/everyinfra/everyinfra-agent-plugins",
-      "updated_at": "2026-12-13T15:19:59Z",
+      "updated_at": "2026-12-13T15:31:17Z",
       "created_at": "2026-09-01T18:23:38Z"
     },
     {
@@ -3404,7 +3404,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/emanuele-em/kanzo",
-      "updated_at": "2026-12-13T13:56:19Z",
+      "updated_at": "2026-12-13T15:35:24Z",
       "created_at": "2026-10-25T11:14:03Z"
     },
     {
@@ -3413,7 +3413,7 @@
       "full_name": "respanai/respan-gateway",
       "owner": "respanai",
       "description": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
-      "stars": 1445,
+      "stars": 1446,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -3440,7 +3440,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/respanai/respan-gateway",
-      "updated_at": "2026-12-13T14:55:15Z",
+      "updated_at": "2026-12-13T15:33:20Z",
       "created_at": "2026-09-25T03:58:19Z"
     },
     {
@@ -4127,7 +4127,7 @@
       "full_name": "ChatCut-Inc/agent-plugin",
       "owner": "ChatCut-Inc",
       "description": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline.",
-      "stars": 1185,
+      "stars": 1186,
       "language": "JavaScript",
       "license": "Apache-2.0",
       "topics": [
@@ -4154,7 +4154,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/ChatCut-Inc/agent-plugin",
-      "updated_at": "2026-12-13T14:25:12Z",
+      "updated_at": "2026-12-13T15:33:12Z",
       "created_at": "2026-06-25T09:45:29Z"
     },
     {
@@ -4566,7 +4566,7 @@
       "full_name": "alisaitteke/photoshop-mcp",
       "owner": "alisaitteke",
       "description": "MCP for Adobe Photoshop. 118 tools. Control from Cursor, Claude or custom LLMs.",
-      "stars": 1085,
+      "stars": 1086,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -4593,7 +4593,7 @@
       ],
       "category": "Media",
       "github_url": "https://github.com/alisaitteke/photoshop-mcp",
-      "updated_at": "2026-12-13T15:08:59Z",
+      "updated_at": "2026-12-13T15:24:10Z",
       "created_at": "2026-01-26T23:43:40Z"
     },
     {
@@ -4695,7 +4695,7 @@
       "full_name": "hetpatel-11/Adobe_Premiere_Pro_MCP",
       "owner": "hetpatel-11",
       "description": "Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.",
-      "stars": 1045,
+      "stars": 1046,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -4722,7 +4722,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP",
-      "updated_at": "2026-12-13T14:53:24Z",
+      "updated_at": "2026-12-13T15:37:50Z",
       "created_at": "2025-07-07T19:21:59Z"
     },
     {
@@ -4957,7 +4957,7 @@
       "full_name": "sbroenne/mcp-server-excel",
       "owner": "sbroenne",
       "description": "Automate real Microsoft Excel with AI via MCP Server or CLI — Power Query, DAX, VBA, PivotTables, and charts.",
-      "stars": 989,
+      "stars": 990,
       "language": "C#",
       "license": "MIT",
       "topics": [
@@ -4984,7 +4984,7 @@
       ],
       "category": "Productivity",
       "github_url": "https://github.com/sbroenne/mcp-server-excel",
-      "updated_at": "2026-12-09T03:09:24Z",
+      "updated_at": "2026-12-13T15:31:21Z",
       "created_at": "2025-10-19T07:31:03Z"
     },
     {
@@ -5101,7 +5101,7 @@
       "full_name": "krakenfx/kraken-cli",
       "owner": "krakenfx",
       "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.",
-      "stars": 977,
+      "stars": 978,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -5128,7 +5128,7 @@
       ],
       "category": "Finance",
       "github_url": "https://github.com/krakenfx/kraken-cli",
-      "updated_at": "2026-12-13T14:36:04Z",
+      "updated_at": "2026-12-13T15:28:39Z",
       "created_at": "2026-03-06T22:18:12Z"
     },
     {
@@ -5768,7 +5768,7 @@
       "full_name": "andrewngcanton-gif/MCP-SuperAssistant-G",
       "owner": "andrewngcanton-gif",
       "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
-      "stars": 832,
+      "stars": 834,
       "language": "TypeScript",
       "license": "GPL-3.0",
       "topics": [
@@ -5792,7 +5792,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-      "updated_at": "2026-12-13T14:54:13Z",
+      "updated_at": "2026-12-13T15:41:06Z",
       "created_at": "2026-11-25T00:19:47Z"
     },
     {
@@ -6275,7 +6275,7 @@
       "full_name": "Zafer-Liu/hivedock",
       "owner": "Zafer-Liu",
       "description": "HiveDock — One shared brain & loadout for all your AI coding agents. Sync Memory, Skills & MCP across 11+ clients locally. | 终结多 Agent 失忆与重复配置：统一管理记忆、Skills 与 MCP 的本地桌面应用。",
-      "stars": 735,
+      "stars": 736,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -6295,7 +6295,7 @@
       ],
       "category": "Knowledge",
       "github_url": "https://github.com/Zafer-Liu/hivedock",
-      "updated_at": "2026-12-12T18:50:39Z",
+      "updated_at": "2026-12-13T15:28:27Z",
       "created_at": "2026-06-05T13:16:55Z"
     },
     {
@@ -7795,6 +7795,29 @@
       "created_at": "2025-08-12T08:25:41Z"
     },
     {
+      "id": 1182117531,
+      "name": "awesome-agent-native-services",
+      "full_name": "haoruilee/awesome-agent-native-services",
+      "owner": "haoruilee",
+      "description": "A curated list of agent-native services and infrastructure for AI agents: email, browsers, memory, sandboxes, payments, and MCP tools. Includes selection criteria and onboarding guides.",
+      "stars": 571,
+      "language": "Python",
+      "license": "Unknown",
+      "topics": [
+        "agent-infrastructure",
+        "agent-native",
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "category": "Database",
+      "github_url": "https://github.com/haoruilee/awesome-agent-native-services",
+      "updated_at": "2026-12-13T15:35:05Z",
+      "created_at": "2026-03-15T04:02:04Z"
+    },
+    {
       "id": 956668631,
       "name": "awesome-osint-mcp-servers",
       "full_name": "soxoj/awesome-osint-mcp-servers",
@@ -7894,35 +7917,12 @@
       "created_at": "2026-10-08T18:07:20Z"
     },
     {
-      "id": 1182117531,
-      "name": "awesome-agent-native-services",
-      "full_name": "haoruilee/awesome-agent-native-services",
-      "owner": "haoruilee",
-      "description": "A curated list of agent-native services and infrastructure for AI agents: email, browsers, memory, sandboxes, payments, and MCP tools. Includes selection criteria and onboarding guides.",
-      "stars": 570,
-      "language": "Python",
-      "license": "Unknown",
-      "topics": [
-        "agent-infrastructure",
-        "agent-native",
-        "ai-agents",
-        "awesome",
-        "awesome-list",
-        "mcp",
-        "model-context-protocol"
-      ],
-      "category": "Database",
-      "github_url": "https://github.com/haoruilee/awesome-agent-native-services",
-      "updated_at": "2026-12-13T09:05:50Z",
-      "created_at": "2026-03-15T04:02:04Z"
-    },
-    {
       "id": 1466709643,
       "name": "ARTEX-CC",
       "full_name": "sresarehumantoo/ARTEX-CC",
       "owner": "sresarehumantoo",
       "description": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
-      "stars": 568,
+      "stars": 570,
       "language": "Go",
       "license": "AGPL-3.0",
       "topics": [
@@ -7944,7 +7944,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/sresarehumantoo/ARTEX-CC",
-      "updated_at": "2026-12-13T15:16:08Z",
+      "updated_at": "2026-12-13T15:38:42Z",
       "created_at": "2026-11-21T15:59:34Z"
     },
     {
@@ -8020,7 +8020,7 @@
       "full_name": "chrisdoc/hevy-mcp",
       "owner": "chrisdoc",
       "description": "Manage your Hevy workouts, routines, folders, and exercise templates. Create and update sessions faster, organize plans, and search exercises to build workouts quickly. Stay synced with changes so your training log is always up to date.",
-      "stars": 562,
+      "stars": 563,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -8036,7 +8036,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/chrisdoc/hevy-mcp",
-      "updated_at": "2026-12-11T21:25:33Z",
+      "updated_at": "2026-12-13T15:30:16Z",
       "created_at": "2025-03-25T15:21:45Z"
     },
     {
@@ -8076,6 +8076,42 @@
       "created_at": "2026-02-25T10:19:14Z"
     },
     {
+      "id": 1222347953,
+      "name": "Autocad-MCP",
+      "full_name": "U-C4N/Autocad-MCP",
+      "owner": "U-C4N",
+      "description": "AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ezdxf — no AutoCAD needed. Mechanical sheets with ISO GD&T and tolerances, P&ID (ISA-5.1), floor plans, pipe and cable takeoffs.",
+      "stars": 560,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "autocad",
+        "autolisp",
+        "cad",
+        "cad-automation",
+        "claude",
+        "claude-code",
+        "cursor",
+        "dwg",
+        "dxf",
+        "ezdxf",
+        "floor-plan",
+        "gdt",
+        "mcp",
+        "mcp-server",
+        "mechanical-engineering",
+        "model-context-protocol",
+        "p-and-id",
+        "technical-drawing",
+        "text-to-cad"
+      ],
+      "category": "Filesystem",
+      "github_url": "https://github.com/U-C4N/Autocad-MCP",
+      "updated_at": "2026-12-13T15:26:44Z",
+      "created_at": "2026-04-27T09:22:46Z"
+    },
+    {
       "id": 1228383845,
       "name": "floci-ui",
       "full_name": "floci-io/floci-ui",
@@ -8104,42 +8140,6 @@
       "github_url": "https://github.com/floci-io/floci-ui",
       "updated_at": "2026-12-11T10:57:00Z",
       "created_at": "2026-05-04T00:37:03Z"
-    },
-    {
-      "id": 1222347953,
-      "name": "Autocad-MCP",
-      "full_name": "U-C4N/Autocad-MCP",
-      "owner": "U-C4N",
-      "description": "AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ezdxf — no AutoCAD needed. Mechanical sheets with ISO GD&T and tolerances, P&ID (ISA-5.1), floor plans, pipe and cable takeoffs.",
-      "stars": 558,
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "ai-agents",
-        "autocad",
-        "autolisp",
-        "cad",
-        "cad-automation",
-        "claude",
-        "claude-code",
-        "cursor",
-        "dwg",
-        "dxf",
-        "ezdxf",
-        "floor-plan",
-        "gdt",
-        "mcp",
-        "mcp-server",
-        "mechanical-engineering",
-        "model-context-protocol",
-        "p-and-id",
-        "technical-drawing",
-        "text-to-cad"
-      ],
-      "category": "Filesystem",
-      "github_url": "https://github.com/U-C4N/Autocad-MCP",
-      "updated_at": "2026-12-13T13:45:10Z",
-      "created_at": "2026-04-27T09:22:46Z"
     },
     {
       "id": 1206029526,
@@ -8831,7 +8831,7 @@
       "full_name": "Sagargupta16/awesome-mcp-servers",
       "owner": "Sagargupta16",
       "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "stars": 507,
+      "stars": 508,
       "language": "Python",
       "license": "CC0-1.0",
       "topics": [
@@ -8847,7 +8847,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "updated_at": "2026-12-13T14:59:36Z",
+      "updated_at": "2026-12-13T15:24:33Z",
       "created_at": "2026-03-04T01:10:56Z"
     },
     {
@@ -9406,7 +9406,7 @@
       "full_name": "iFurySt/open-browser-use",
       "owner": "iFurySt",
       "description": "🔮 Platform-neutral Browser Use for AI agents: real Chrome automation with a CLI + SDKs, no lock-in, dead simple.",
-      "stars": 448,
+      "stars": 449,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -9433,7 +9433,7 @@
       ],
       "category": "Browser",
       "github_url": "https://github.com/iFurySt/open-browser-use",
-      "updated_at": "2026-12-11T23:04:48Z",
+      "updated_at": "2026-12-13T15:22:09Z",
       "created_at": "2026-04-24T14:37:24Z"
     },
     {
@@ -10660,7 +10660,7 @@
       "full_name": "JaySpiffy/GameAssetStudio",
       "owner": "JaySpiffy",
       "description": "Spiffy Asset Studio (formerly Game Asset Studio): free, open-source local AI 2D game art. Sprites, Wan 2.2 animation, autotiles, normal-map lighting, game audio, Godot 4 & Unity export and 127 MCP tools.",
-      "stars": 383,
+      "stars": 384,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -10676,7 +10676,7 @@
       ],
       "category": "Media",
       "github_url": "https://github.com/JaySpiffy/GameAssetStudio",
-      "updated_at": "2026-12-13T14:03:06Z",
+      "updated_at": "2026-12-13T15:40:20Z",
       "created_at": "2026-11-22T14:42:46Z"
     },
     {
@@ -10826,33 +10826,6 @@
       "created_at": "2025-03-01T08:02:03Z"
     },
     {
-      "id": 934358660,
-      "name": "MCPSharp",
-      "full_name": "afrise/MCPSharp",
-      "owner": "afrise",
-      "description": "MCPSharp is a .NET library that helps you build Model Context Protocol (MCP) servers and clients - the standardized API protocol used by AI assistants and models.",
-      "stars": 378,
-      "language": "C#",
-      "license": "MIT",
-      "topics": [
-        "ai",
-        "aifunctions",
-        "dotnet",
-        "dotnet-standard",
-        "mcp",
-        "mcp-client",
-        "mcp-server",
-        "microsoft-extensions-ai",
-        "model-context-protocol",
-        "sdk",
-        "semantic-kernel"
-      ],
-      "category": "DevTools",
-      "github_url": "https://github.com/afrise/MCPSharp",
-      "updated_at": "2026-11-18T09:49:17Z",
-      "created_at": "2025-02-17T17:39:43Z"
-    },
-    {
       "id": 982172059,
       "name": "mikrotik-mcp",
       "full_name": "wiresage/mikrotik-mcp",
@@ -10881,6 +10854,33 @@
       "github_url": "https://github.com/wiresage/mikrotik-mcp",
       "updated_at": "2026-12-13T03:18:58Z",
       "created_at": "2025-05-12T13:33:31Z"
+    },
+    {
+      "id": 934358660,
+      "name": "MCPSharp",
+      "full_name": "afrise/MCPSharp",
+      "owner": "afrise",
+      "description": "MCPSharp is a .NET library that helps you build Model Context Protocol (MCP) servers and clients - the standardized API protocol used by AI assistants and models.",
+      "stars": 378,
+      "language": "C#",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "aifunctions",
+        "dotnet",
+        "dotnet-standard",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "microsoft-extensions-ai",
+        "model-context-protocol",
+        "sdk",
+        "semantic-kernel"
+      ],
+      "category": "DevTools",
+      "github_url": "https://github.com/afrise/MCPSharp",
+      "updated_at": "2026-11-18T09:49:17Z",
+      "created_at": "2025-02-17T17:39:43Z"
     },
     {
       "id": 1146753014,
@@ -11278,7 +11278,7 @@
       "full_name": "DicSeek/gemlatch",
       "owner": "DicSeek",
       "description": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
-      "stars": 356,
+      "stars": 357,
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [
@@ -11301,7 +11301,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/DicSeek/gemlatch",
-      "updated_at": "2026-12-13T14:39:55Z",
+      "updated_at": "2026-12-13T15:29:41Z",
       "created_at": "2026-11-30T11:27:43Z"
     },
     {
@@ -11941,6 +11941,39 @@
       "created_at": "2024-07-22T14:09:50Z"
     },
     {
+      "id": 1255745759,
+      "name": "fennara-godot-ai",
+      "full_name": "fennaraOfficial/fennara-godot-ai",
+      "owner": "fennaraOfficial",
+      "description": "AI chat and agent tooling for Godot, with both MCP support and in-built native chat window.",
+      "stars": 328,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "ai-game-development",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gamedev",
+        "gdscript",
+        "godot",
+        "godot-4",
+        "godot-addon",
+        "godot-engine",
+        "godot-plugin",
+        "indiegamedev",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/fennaraOfficial/fennara-godot-ai",
+      "updated_at": "2026-12-13T15:21:19Z",
+      "created_at": "2026-06-01T06:16:55Z"
+    },
+    {
       "id": 998704750,
       "name": "paws-on-mcp",
       "full_name": "hemanth/paws-on-mcp",
@@ -12030,39 +12063,6 @@
       "github_url": "https://github.com/bibinprathap/VeritasGraph",
       "updated_at": "2026-12-08T18:52:51Z",
       "created_at": "2025-09-06T08:10:17Z"
-    },
-    {
-      "id": 1255745759,
-      "name": "fennara-godot-ai",
-      "full_name": "fennaraOfficial/fennara-godot-ai",
-      "owner": "fennaraOfficial",
-      "description": "AI chat and agent tooling for Godot, with both MCP support and in-built native chat window.",
-      "stars": 327,
-      "language": "Rust",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "ai-coding",
-        "ai-game-development",
-        "claude-code",
-        "codex",
-        "cursor",
-        "gamedev",
-        "gdscript",
-        "godot",
-        "godot-4",
-        "godot-addon",
-        "godot-engine",
-        "godot-plugin",
-        "indiegamedev",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/fennaraOfficial/fennara-godot-ai",
-      "updated_at": "2026-12-11T03:20:01Z",
-      "created_at": "2026-06-01T06:16:55Z"
     },
     {
       "id": 1200192516,
