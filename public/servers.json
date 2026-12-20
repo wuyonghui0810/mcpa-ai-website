@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:27:48.660331+00:00",
+  "generated_at": "2026-12-20T07:43:01.602049+00:00",
   "count": 500,
   "servers": [
     {
@@ -44,7 +44,7 @@
       "full_name": "DeusData/codebase-memory-mcp",
       "owner": "DeusData",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-      "stars": 50182,
+      "stars": 50183,
       "language": "C",
       "license": "MIT",
       "topics": [
@@ -71,7 +71,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/DeusData/codebase-memory-mcp",
-      "updated_at": "2026-12-20T07:25:37Z",
+      "updated_at": "2026-12-20T07:38:06Z",
       "created_at": "2026-02-24T22:01:00Z"
     },
     {
@@ -80,7 +80,7 @@
       "full_name": "ahujasid/mcp-for-blender",
       "owner": "ahujasid",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "stars": 40171,
+      "stars": 40178,
       "language": "Python",
       "license": "GPL-3.0",
       "topics": [
@@ -98,7 +98,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/ahujasid/mcp-for-blender",
-      "updated_at": "2026-12-20T07:27:17Z",
+      "updated_at": "2026-12-20T07:41:35Z",
       "created_at": "2025-03-07T09:58:58Z"
     },
     {
@@ -132,7 +132,7 @@
       "full_name": "jub0t/Concat",
       "owner": "jub0t",
       "description": "The open-source CapCut alternative (with MCP).",
-      "stars": 28612,
+      "stars": 28614,
       "language": "Rust",
       "license": "AGPL-3.0",
       "topics": [
@@ -154,7 +154,7 @@
       ],
       "category": "Productivity",
       "github_url": "https://github.com/jub0t/Concat",
-      "updated_at": "2026-12-20T07:11:38Z",
+      "updated_at": "2026-12-20T07:38:37Z",
       "created_at": "2026-08-25T18:34:47Z"
     },
     {
@@ -163,7 +163,7 @@
       "full_name": "xerj-org/xerj",
       "owner": "xerj-org",
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-      "stars": 27758,
+      "stars": 27761,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -190,7 +190,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/xerj-org/xerj",
-      "updated_at": "2026-12-20T07:27:05Z",
+      "updated_at": "2026-12-20T07:42:31Z",
       "created_at": "2026-06-30T04:32:45Z"
     },
     {
@@ -199,7 +199,7 @@
       "full_name": "Evil0ctal/Douyin_TikTok_Download_API",
       "owner": "Evil0ctal",
       "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
-      "stars": 22002,
+      "stars": 22003,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -225,7 +225,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-      "updated_at": "2026-12-20T07:12:21Z",
+      "updated_at": "2026-12-20T07:38:58Z",
       "created_at": "2021-11-07T01:35:09Z"
     },
     {
@@ -580,7 +580,7 @@
       "full_name": "irinabuht12-oss/google-ads-meta-ads-mcp",
       "owner": "irinabuht12-oss",
       "description": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
-      "stars": 9744,
+      "stars": 9745,
       "language": "Unknown",
       "license": "MIT",
       "topics": [
@@ -607,7 +607,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
-      "updated_at": "2026-12-20T07:25:29Z",
+      "updated_at": "2026-12-20T07:33:10Z",
       "created_at": "2026-04-06T04:41:14Z"
     },
     {
@@ -1165,7 +1165,7 @@
       ],
       "category": "Filesystem",
       "github_url": "https://github.com/INK-Q/agy-fast",
-      "updated_at": "2026-12-20T07:00:12Z",
+      "updated_at": "2026-12-20T07:36:47Z",
       "created_at": "2026-11-19T04:58:46Z"
     },
     {
@@ -1342,7 +1342,7 @@
       "full_name": "scenario-labs/skills",
       "owner": "scenario-labs",
       "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-      "stars": 5224,
+      "stars": 5225,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1369,7 +1369,7 @@
       ],
       "category": "Media",
       "github_url": "https://github.com/scenario-labs/skills",
-      "updated_at": "2026-12-20T07:25:46Z",
+      "updated_at": "2026-12-20T07:38:51Z",
       "created_at": "2026-08-12T10:08:49Z"
     },
     {
@@ -5155,7 +5155,7 @@
       "full_name": "lumtekvn/lumreels",
       "owner": "lumtekvn",
       "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.",
-      "stars": 957,
+      "stars": 958,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -5182,7 +5182,7 @@
       ],
       "category": "DevTools",
       "github_url": "https://github.com/lumtekvn/lumreels",
-      "updated_at": "2026-12-20T06:46:41Z",
+      "updated_at": "2026-12-20T07:40:23Z",
       "created_at": "2026-11-27T17:34:40Z"
     },
     {
@@ -6469,6 +6469,42 @@
       "created_at": "2025-01-23T23:01:25Z"
     },
     {
+      "id": 1496357476,
+      "name": "rustyard",
+      "full_name": "rustyardorg/rustyard",
+      "owner": "rustyardorg",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "stars": 728,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "app-store",
+        "cli",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "iced",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "openapi",
+        "package-manager",
+        "registry",
+        "rest-api",
+        "rust",
+        "rust-alternatives",
+        "rust-apps",
+        "windows"
+      ],
+      "category": "DevTools",
+      "github_url": "https://github.com/rustyardorg/rustyard",
+      "updated_at": "2026-12-20T07:34:38Z",
+      "created_at": "2026-12-14T13:17:13Z"
+    },
+    {
       "id": 1201551010,
       "name": "horosa-skill",
       "full_name": "Horace-Maxwell/horosa-skill",
@@ -6503,42 +6539,6 @@
       "github_url": "https://github.com/Horace-Maxwell/horosa-skill",
       "updated_at": "2026-12-19T23:37:14Z",
       "created_at": "2026-04-04T20:39:55Z"
-    },
-    {
-      "id": 1496357476,
-      "name": "rustyard",
-      "full_name": "rustyardorg/rustyard",
-      "owner": "rustyardorg",
-      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "stars": 726,
-      "language": "Rust",
-      "license": "MIT",
-      "topics": [
-        "ai-agents",
-        "app-store",
-        "cli",
-        "cross-platform",
-        "desktop-app",
-        "developer-tools",
-        "iced",
-        "linux",
-        "macos",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "openapi",
-        "package-manager",
-        "registry",
-        "rest-api",
-        "rust",
-        "rust-alternatives",
-        "rust-apps",
-        "windows"
-      ],
-      "category": "DevTools",
-      "github_url": "https://github.com/rustyardorg/rustyard",
-      "updated_at": "2026-12-20T07:19:22Z",
-      "created_at": "2026-12-14T13:17:13Z"
     },
     {
       "id": 1113421659,
@@ -7140,7 +7140,7 @@
       "full_name": "U-C4N/Autocad-MCP",
       "owner": "U-C4N",
       "description": "AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ezdxf — no AutoCAD needed. Mechanical sheets with ISO GD&T and tolerances, P&ID (ISA-5.1), floor plans, pipe and cable takeoffs.",
-      "stars": 647,
+      "stars": 648,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -7167,7 +7167,7 @@
       ],
       "category": "Filesystem",
       "github_url": "https://github.com/U-C4N/Autocad-MCP",
-      "updated_at": "2026-12-20T02:52:42Z",
+      "updated_at": "2026-12-20T07:36:17Z",
       "created_at": "2026-04-27T09:22:46Z"
     },
     {
@@ -8373,7 +8373,7 @@
       "full_name": "clipy-recorder/clipy-mcp",
       "owner": "clipy-recorder",
       "description": "Screen recording MCP server for Clipy: Claude, Codex, Cursor and any MCP client search your screen recordings and read transcripts, summaries and key moments.",
-      "stars": 555,
+      "stars": 556,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -8392,7 +8392,7 @@
       ],
       "category": "Search",
       "github_url": "https://github.com/clipy-recorder/clipy-mcp",
-      "updated_at": "2026-12-20T06:18:50Z",
+      "updated_at": "2026-12-20T07:37:01Z",
       "created_at": "2026-07-04T08:11:06Z"
     },
     {
@@ -8486,6 +8486,39 @@
       "created_at": "2026-02-24T22:13:00Z"
     },
     {
+      "id": 1043885575,
+      "name": "knolo-core",
+      "full_name": "HiveForensics-AI/knolo-core",
+      "owner": "HiveForensics-AI",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": 549,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "deterministic-search",
+        "gemini-cli-extension",
+        "knolo",
+        "knowledge-bases",
+        "knowledge-sharing",
+        "llm",
+        "local-first-ai",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "provenance",
+        "rag",
+        "retrieval-engineering",
+        "verifiable-ai"
+      ],
+      "category": "Database",
+      "github_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "updated_at": "2026-12-20T07:42:16Z",
+      "created_at": "2025-08-24T20:27:08Z"
+    },
+    {
       "id": 1431463226,
       "name": "sill",
       "full_name": "lemonadesaltbagel/sill",
@@ -8573,39 +8606,6 @@
       "github_url": "https://github.com/okx/agent-trade-kit",
       "updated_at": "2026-12-19T14:08:50Z",
       "created_at": "2026-03-03T11:35:24Z"
-    },
-    {
-      "id": 1043885575,
-      "name": "knolo-core",
-      "full_name": "HiveForensics-AI/knolo-core",
-      "owner": "HiveForensics-AI",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "stars": 543,
-      "language": "JavaScript",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "deterministic-search",
-        "gemini-cli-extension",
-        "knolo",
-        "knowledge-bases",
-        "knowledge-sharing",
-        "llm",
-        "local-first-ai",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "multi-agent-systems",
-        "provenance",
-        "rag",
-        "retrieval-engineering",
-        "verifiable-ai"
-      ],
-      "category": "Database",
-      "github_url": "https://github.com/HiveForensics-AI/knolo-core",
-      "updated_at": "2026-12-20T07:20:44Z",
-      "created_at": "2025-08-24T20:27:08Z"
     },
     {
       "id": 1176838622,
@@ -9073,7 +9073,7 @@
       "full_name": "agent-next/polymarket-paper-trader",
       "owner": "agent-next",
       "description": "Paper trading simulator for Polymarket",
-      "stars": 507,
+      "stars": 508,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -9098,7 +9098,7 @@
       ],
       "category": "Database",
       "github_url": "https://github.com/agent-next/polymarket-paper-trader",
-      "updated_at": "2026-12-19T16:24:38Z",
+      "updated_at": "2026-12-20T07:32:54Z",
       "created_at": "2026-03-01T01:49:47Z"
     },
     {
@@ -10754,27 +10754,6 @@
       "created_at": "2026-03-18T21:50:10Z"
     },
     {
-      "id": 896943331,
-      "name": "mcp-server",
-      "full_name": "e2b-dev/mcp-server",
-      "owner": "e2b-dev",
-      "description": "Giving Claude ability to run code with E2B via MCP (Model Context Protocol)",
-      "stars": 397,
-      "language": "JavaScript",
-      "license": "Apache-2.0",
-      "topics": [
-        "anthropic",
-        "claude",
-        "claude-3-5-sonnet",
-        "claude-ai",
-        "model-context-protocol"
-      ],
-      "category": "Other",
-      "github_url": "https://github.com/e2b-dev/mcp-server",
-      "updated_at": "2026-12-10T18:01:09Z",
-      "created_at": "2024-12-01T17:26:15Z"
-    },
-    {
       "id": 1410624194,
       "name": "Consensus-OSINT",
       "full_name": "OSINT-Experts-Society/Consensus-OSINT",
@@ -10809,6 +10788,27 @@
       "github_url": "https://github.com/OSINT-Experts-Society/Consensus-OSINT",
       "updated_at": "2026-12-19T21:47:36Z",
       "created_at": "2026-10-08T16:08:36Z"
+    },
+    {
+      "id": 896943331,
+      "name": "mcp-server",
+      "full_name": "e2b-dev/mcp-server",
+      "owner": "e2b-dev",
+      "description": "Giving Claude ability to run code with E2B via MCP (Model Context Protocol)",
+      "stars": 397,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "anthropic",
+        "claude",
+        "claude-3-5-sonnet",
+        "claude-ai",
+        "model-context-protocol"
+      ],
+      "category": "Other",
+      "github_url": "https://github.com/e2b-dev/mcp-server",
+      "updated_at": "2026-12-10T18:01:09Z",
+      "created_at": "2024-12-01T17:26:15Z"
     },
     {
       "id": 958733763,
@@ -12532,6 +12532,42 @@
       "created_at": "2026-02-08T02:34:15Z"
     },
     {
+      "id": 1187652783,
+      "name": "kinocut",
+      "full_name": "KyaniteLabs/kinocut",
+      "owner": "KyaniteLabs",
+      "description": "Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.",
+      "stars": 319,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-tools",
+        "ai-agents",
+        "ai-video",
+        "claude",
+        "claude-code",
+        "cli",
+        "cursor",
+        "ffmpeg",
+        "gemini-cli-extension",
+        "hyperframes",
+        "mcp",
+        "mcp-server",
+        "media-automation",
+        "model-context-protocol",
+        "python",
+        "python-library",
+        "subtitles",
+        "video",
+        "video-automation",
+        "video-editing"
+      ],
+      "category": "DevTools",
+      "github_url": "https://github.com/KyaniteLabs/kinocut",
+      "updated_at": "2026-12-20T07:28:36Z",
+      "created_at": "2026-03-21T01:27:25Z"
+    },
+    {
       "id": 1342500731,
       "name": "halofy",
       "full_name": "halofyai/halofy",
@@ -12566,42 +12602,6 @@
       "github_url": "https://github.com/halofyai/halofy",
       "updated_at": "2026-11-16T09:55:03Z",
       "created_at": "2026-08-22T06:09:53Z"
-    },
-    {
-      "id": 1187652783,
-      "name": "kinocut",
-      "full_name": "KyaniteLabs/kinocut",
-      "owner": "KyaniteLabs",
-      "description": "Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.",
-      "stars": 318,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-tools",
-        "ai-agents",
-        "ai-video",
-        "claude",
-        "claude-code",
-        "cli",
-        "cursor",
-        "ffmpeg",
-        "gemini-cli-extension",
-        "hyperframes",
-        "mcp",
-        "mcp-server",
-        "media-automation",
-        "model-context-protocol",
-        "python",
-        "python-library",
-        "subtitles",
-        "video",
-        "video-automation",
-        "video-editing"
-      ],
-      "category": "DevTools",
-      "github_url": "https://github.com/KyaniteLabs/kinocut",
-      "updated_at": "2026-12-19T23:48:33Z",
-      "created_at": "2026-03-21T01:27:25Z"
     },
     {
       "id": 1150645924,
@@ -14868,7 +14868,7 @@
       "full_name": "GetBusbar/busbar",
       "owner": "GetBusbar",
       "description": "The self-hosted execution boundary for AI systems. Govern models (6 native LLM protocols, 36 pairs), MCP tools, A2A agents, and realtime streams in one fast Rust binary.",
-      "stars": 250,
+      "stars": 251,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -14895,7 +14895,7 @@
       ],
       "category": "Other",
       "github_url": "https://github.com/GetBusbar/busbar",
-      "updated_at": "2026-12-20T02:02:46Z",
+      "updated_at": "2026-12-20T07:28:20Z",
       "created_at": "2026-05-29T02:56:19Z"
     },
     {
